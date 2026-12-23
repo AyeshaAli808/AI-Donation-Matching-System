@@ -1,0 +1,39 @@
+# AI Donation Matching & Management System
+
+An AI-powered donation management system built using n8n and Google Gemini.
+
+## Project Overview
+This project automates donation analysis and matching recommendations. It processes donor information, analyzes donation details using AI, and sends recommendations through Gmail.
+
+## How It Works
+1. Donors submit donation details through Google Forms.
+2. Responses are stored in Google Sheets.
+3. n8n detects new donation entries.
+4. Google Gemini AI analyzes the donation.
+5. AI suggests potential recipients and matching recommendations.
+6. Gmail sends the AI-generated report.
+
+## Key Features
+- Automated donation collection
+- AI-powered donation analysis
+- Donation category and quantity identification
+- Location-based matching suggestions
+- Automated Gmail notifications
+
+## Technologies Used
+- n8n
+- Google Gemini AI
+- Google Forms
+- Google Sheets
+- Gmail
+
+## Workflow
+Google Forms → Google Sheets → n8n AI Agent → Gemini AI → Gmail
+
+## Project Status
+Initial version completed. AI-generated recommendations are suggestions and are not confirmed charity placements.
+
+## Author
+Ayesha Ali
+
+GitHub: https://github.com/AyeshaAli808
